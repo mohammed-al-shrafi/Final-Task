@@ -1,0 +1,184 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800&family=Cairo:wght@300;400;600;700;900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #1a8c8c;
+  --primary-dark: #146969;
+  --secondary: #0a2540;
+  --accent: #4ecdc4;
+  --light-bg: #f0f9f9;
+  --text-dark: #1a1a1a;
+  --text-light: #666;
+}
+
+body {
+  font-family: 'Tajawal', sans-serif;
+  color: var(--text-dark);
+  background: #fff;
+  line-height: 1.7;
+  overflow-x: hidden;
+  direction: rtl;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+/* Common Section Styles */
+.section-title {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-title h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+  font-family: 'Cairo', sans-serif;
+}
+
+.section-title p {
+  font-size: 1.1rem;
+  color: var(--text-light);
+}
+
+/* CTA Section */
+.cta-section {
+  padding: 5rem 2rem;
+  background: var(--light-bg);
+  text-align: center;
+}
+
+.cta-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-container h2 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 2rem;
+  font-family: 'Cairo', sans-serif;
+}
+
+.cta-form {
+  display: flex;
+  gap: 1rem;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta-form input {
+  flex: 1;
+  padding: 1rem 1.5rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-family: 'Tajawal', sans-serif;
+  transition: border-color 0.3s ease;
+}
+
+.cta-form input:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.cta-form button {
+  padding: 1rem 2.5rem;
+  background: var(--secondary);
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: 'Tajawal', sans-serif;
+}
+
+.cta-form button:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(26, 140, 140, 0.3);
+}
+
+.cta-button {
+  background: var(--secondary);
+  color: white;
+  padding: 0.75rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  border: none;
+  cursor: pointer;
+  display: inline-block;
+  font-family: 'Tajawal', sans-serif;
+}
+
+.cta-button:hover {
+  background: var(--primary);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(26, 140, 140, 0.3);
+}
+
+.cta-button.secondary {
+  background: transparent;
+  color: var(--primary);
+  border: 2px solid var(--primary);
+}
+
+.cta-button.secondary:hover {
+  background: var(--primary);
+  color: white;
+}
+
+.service-detail-hero {
+  background: var(--light-bg);
+  padding: 4rem 2rem;
+  text-align: center;
+}
+
+.service-detail-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  color: var(--secondary);
+  margin-bottom: 1rem;
+  font-family: 'Cairo', sans-serif;
+}
+
+.service-detail-hero p {
+  font-size: 1.2rem;
+  color: var(--text-light);
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .section-title h2,
+  .service-detail-hero h1 {
+    font-size: 2rem;
+  }
+
+  .cta-container h2 {
+    font-size: 2rem;
+  }
+
+  .cta-form {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,58 @@
+.services-cards-grid {
+  max-width: 1400px;
+  margin: 4rem auto;
+  padding: 0 2rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.service-box {
+  background: var(--light-bg);
+  padding: 2.5rem;
+  border-radius: 20px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+.service-box:hover {
+  background: var(--primary);
+  color: white;
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(26, 140, 140, 0.3);
+}
+
+.service-box h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  font-family: 'Cairo', sans-serif;
+}
+
+.service-box.wide {
+  grid-column: 1 / -1;
+}
+
+.service-box.active {
+  background: var(--secondary);
+  color: white;
+}
+
+.service-box.active:hover {
+  background: var(--secondary);
+}
+
+.services-section {
+  padding: 2rem 2rem 6rem;
+}
+
+.service-card .cta-button {
+  margin-top: 1rem;
+}
+
+@media (max-width: 768px) {
+  .services-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
